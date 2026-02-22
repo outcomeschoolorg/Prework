@@ -1,0 +1,2523 @@
+Page 1
+Outcome School - Prospective Student Assessment
+200 multiple-choice questions
+Instructions:
+ Choose the option (A-D) that best matches how you typically think, feel, and behave.
+There are no trick questions. Answer honestly.
+Core traits measured:
+ Curiosity | Grit + resilience | Critical thinking | Attention to detail | Growth
+mindset + coachability
+Outcome School
+ | admission@outcomeschool.org | outcomeschool.org/apply
+Page 2
+Assessment Questions
+1. (Curiosity) You're introduced to a tool you\222ve never seen before. What do you do first?
+A. I avoid it unless it\222s required.
+B. I follow a guide step-by-step and move on when it works.
+C. I explore the basics, ask a few targeted questions, and try a small experiment.
+D. I wait for someone to explain it to me before I start.
+2. (Curiosity) You\222re reading a tutorial and a concept doesn\222t click. What\222s your next move?
+A. I wait for someone to explain it to me before I start.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I follow a guide step-by-step and move on when it works.
+D. I avoid it unless it\222s required.
+3. (Curiosity) You notice a teammate uses a shortcut. How do you respond?
+A. I follow a guide step-by-step and move on when it works.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I avoid it unless it\222s required.
+D. I wait for someone to explain it to me before I start.
+4. (Curiosity) You finish an assignment early. What do you do with the extra time?
+A. I wait for someone to explain it to me before I start.
+B. I avoid it unless it\222s required.
+C. I follow a guide step-by-step and move on when it works.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+5. (Curiosity) A class topic sparks your interest. What\222s your natural reaction?
+A. I avoid it unless it\222s required.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I follow a guide step-by-step and move on when it works.
+D. I wait for someone to explain it to me before I start.
+6. (Curiosity) You\222re given a vague problem statement. What do you do?
+A. I wait for someone to explain it to me before I start.
+B. I avoid it unless it\222s required.
+C. I follow a guide step-by-step and move on when it works.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+7. (Curiosity) You see a new feature in a product you use daily. What do you do?
+Page 3
+A. I avoid it unless it\222s required.
+B. I follow a guide step-by-step and move on when it works.
+C. I wait for someone to explain it to me before I start.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+8. (Curiosity) You\222re stuck between two approaches. What do you do next?
+A. I avoid it unless it\222s required.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I wait for someone to explain it to me before I start.
+D. I follow a guide step-by-step and move on when it works.
+9. (Curiosity) A mentor mentions an unfamiliar term in passing. What do you do?
+A. I wait for someone to explain it to me before I start.
+B. I avoid it unless it\222s required.
+C. I explore the basics, ask a few targeted questions, and try a small experiment.
+D. I follow a guide step-by-step and move on when it works.
+10. (Curiosity) You join a new cohort with a different learning platform. What do you do?
+A. I follow a guide step-by-step and move on when it works.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I wait for someone to explain it to me before I start.
+D. I avoid it unless it\222s required.
+11. (Curiosity) You hear about an industry role you don\222t recognize. What do you do?
+A. I avoid it unless it\222s required.
+B. I follow a guide step-by-step and move on when it works.
+C. I explore the basics, ask a few targeted questions, and try a small experiment.
+D. I wait for someone to explain it to me before I start.
+12. (Curiosity) A project asks you to use an API you\222ve never used. How do you start?
+A. I follow a guide step-by-step and move on when it works.
+B. I avoid it unless it\222s required.
+C. I wait for someone to explain it to me before I start.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+13. (Curiosity) You receive a dataset with unknown columns. What do you do first?
+A. I wait for someone to explain it to me before I start.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I avoid it unless it\222s required.
+Page 4
+D. I follow a guide step-by-step and move on when it works.
+14. (Curiosity) You watch a demo and wonder 'how did they do that?'. What do you do?
+A. I explore the basics, ask a few targeted questions, and try a small experiment.
+B. I wait for someone to explain it to me before I start.
+C. I avoid it unless it\222s required.
+D. I follow a guide step-by-step and move on when it works.
+15. (Curiosity) You\222re assigned to research a small topic for the group. How do you approach
+it?
+A. I follow a guide step-by-step and move on when it works.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I wait for someone to explain it to me before I start.
+D. I avoid it unless it\222s required.
+16. (Curiosity) You notice a pattern in your mistakes. What do you do?
+A. I avoid it unless it\222s required.
+B. I follow a guide step-by-step and move on when it works.
+C. I explore the basics, ask a few targeted questions, and try a small experiment.
+D. I wait for someone to explain it to me before I start.
+17. (Curiosity) You find conflicting answers online. What do you do?
+A. I avoid it unless it\222s required.
+B. I wait for someone to explain it to me before I start.
+C. I explore the basics, ask a few targeted questions, and try a small experiment.
+D. I follow a guide step-by-step and move on when it works.
+18. (Curiosity) A lesson ends, but you still have questions. What do you do?
+A. I explore the basics, ask a few targeted questions, and try a small experiment.
+B. I wait for someone to explain it to me before I start.
+C. I avoid it unless it\222s required.
+D. I follow a guide step-by-step and move on when it works.
+19. (Curiosity) You\222re exploring a codebase and find a confusing function. What do you do?
+A. I avoid it unless it\222s required.
+B. I follow a guide step-by-step and move on when it works.
+C. I wait for someone to explain it to me before I start.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+20. (Curiosity) You meet someone in tech and they mention their workflow. What do you do?
+Page 5
+A. I avoid it unless it\222s required.
+B. I follow a guide step-by-step and move on when it works.
+C. I wait for someone to explain it to me before I start.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+21. (Curiosity) You\222re asked to choose a career track. How do you decide?
+A. I wait for someone to explain it to me before I start.
+B. I avoid it unless it\222s required.
+C. I follow a guide step-by-step and move on when it works.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+22. (Curiosity) You find a library that solves your problem. What do you do before using it?
+A. I explore the basics, ask a few targeted questions, and try a small experiment.
+B. I follow a guide step-by-step and move on when it works.
+C. I wait for someone to explain it to me before I start.
+D. I avoid it unless it\222s required.
+23. (Curiosity) You\222ve never used a command-line tool before. What do you do?
+A. I wait for someone to explain it to me before I start.
+B. I follow a guide step-by-step and move on when it works.
+C. I avoid it unless it\222s required.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+24. (Curiosity) You see a bug, but it\222s not required to fix for the assignment. What do you do?
+A. I wait for someone to explain it to me before I start.
+B. I avoid it unless it\222s required.
+C. I follow a guide step-by-step and move on when it works.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+25. (Curiosity) You get an error message you\222ve never seen. What do you do?
+A. I explore the basics, ask a few targeted questions, and try a small experiment.
+B. I follow a guide step-by-step and move on when it works.
+C. I avoid it unless it\222s required.
+D. I wait for someone to explain it to me before I start.
+26. (Curiosity) You\222re learning a new concept and want to remember it. What do you do?
+A. I explore the basics, ask a few targeted questions, and try a small experiment.
+B. I avoid it unless it\222s required.
+C. I follow a guide step-by-step and move on when it works.
+Page 6
+D. I wait for someone to explain it to me before I start.
+27. (Curiosity) You\222re in a group project and a teammate suggests a new idea. What do you do?
+A. I wait for someone to explain it to me before I start.
+B. I follow a guide step-by-step and move on when it works.
+C. I avoid it unless it\222s required.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+28. (Curiosity) You\222re unsure why a solution works. What do you do?
+A. I explore the basics, ask a few targeted questions, and try a small experiment.
+B. I follow a guide step-by-step and move on when it works.
+C. I wait for someone to explain it to me before I start.
+D. I avoid it unless it\222s required.
+29. (Curiosity) You see a tutorial that\222s popular but long. What do you do?
+A. I explore the basics, ask a few targeted questions, and try a small experiment.
+B. I avoid it unless it\222s required.
+C. I wait for someone to explain it to me before I start.
+D. I follow a guide step-by-step and move on when it works.
+30. (Curiosity) You\222re told 'just follow the steps.' What do you do?
+A. I explore the basics, ask a few targeted questions, and try a small experiment.
+B. I wait for someone to explain it to me before I start.
+C. I avoid it unless it\222s required.
+D. I follow a guide step-by-step and move on when it works.
+31. (Curiosity) You\222re given a chance to attend an optional workshop. What do you do?
+A. I follow a guide step-by-step and move on when it works.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I avoid it unless it\222s required.
+D. I wait for someone to explain it to me before I start.
+32. (Curiosity) You find a metric that contradicts the narrative. What do you do?
+A. I wait for someone to explain it to me before I start.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I avoid it unless it\222s required.
+D. I follow a guide step-by-step and move on when it works.
+33. (Curiosity) You notice a feature request from users. What do you do?
+Page 7
+A. I wait for someone to explain it to me before I start.
+B. I avoid it unless it\222s required.
+C. I follow a guide step-by-step and move on when it works.
+D. I explore the basics, ask a few targeted questions, and try a small experiment.
+34. (Curiosity) You\222re studying and you hit a 'why' moment. What do you do?
+A. I wait for someone to explain it to me before I start.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I follow a guide step-by-step and move on when it works.
+D. I avoid it unless it\222s required.
+35. (Curiosity) You see someone\222s portfolio project and it inspires you. What do you do?
+A. I wait for someone to explain it to me before I start.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I follow a guide step-by-step and move on when it works.
+D. I avoid it unless it\222s required.
+36. (Curiosity) You\222re asked to explain your work. What do you do to prepare?
+A. I explore the basics, ask a few targeted questions, and try a small experiment.
+B. I follow a guide step-by-step and move on when it works.
+C. I avoid it unless it\222s required.
+D. I wait for someone to explain it to me before I start.
+37. (Curiosity) You discover a new shortcut in your editor. What do you do?
+A. I avoid it unless it\222s required.
+B. I follow a guide step-by-step and move on when it works.
+C. I explore the basics, ask a few targeted questions, and try a small experiment.
+D. I wait for someone to explain it to me before I start.
+38. (Curiosity) You have to pick between two tutorials. What do you look for?
+A. I follow a guide step-by-step and move on when it works.
+B. I explore the basics, ask a few targeted questions, and try a small experiment.
+C. I avoid it unless it\222s required.
+D. I wait for someone to explain it to me before I start.
+39. (Curiosity) You\222re learning from a mistake. What do you do next?
+A. I follow a guide step-by-step and move on when it works.
+B. I wait for someone to explain it to me before I start.
+C. I explore the basics, ask a few targeted questions, and try a small experiment.
+Page 8
+D. I avoid it unless it\222s required.
+40. (Curiosity) You\222re curious about how a website is built. What do you do?
+A. I wait for someone to explain it to me before I start.
+B. I avoid it unless it\222s required.
+C. I explore the basics, ask a few targeted questions, and try a small experiment.
+D. I follow a guide step-by-step and move on when it works.
+41. (Grit + Resilience) You\222ve been stuck on a bug for an hour. What do you do next?
+A. I pause the task and come back only if I have to.
+B. I break the problem down, try another approach, and keep going until I make progress.
+C. I quit and assume I\222m not good at it.
+D. I take a short break, then retry with a checklist.
+42. (Grit + Resilience) You fail a quiz or checkpoint. How do you respond?
+A. I take a short break, then retry with a checklist.
+B. I pause the task and come back only if I have to.
+C. I quit and assume I\222m not good at it.
+D. I break the problem down, try another approach, and keep going until I make progress.
+43. (Grit + Resilience) Your code works locally but breaks in deployment. What do you do?
+A. I break the problem down, try another approach, and keep going until I make progress.
+B. I take a short break, then retry with a checklist.
+C. I pause the task and come back only if I have to.
+D. I quit and assume I\222m not good at it.
+44. (Grit + Resilience) You feel overwhelmed by the workload this week. What\222s your move?
+A. I pause the task and come back only if I have to.
+B. I quit and assume I\222m not good at it.
+C. I take a short break, then retry with a checklist.
+D. I break the problem down, try another approach, and keep going until I make progress.
+45. (Grit + Resilience) A teammate drops out of a group task unexpectedly. What do you do?
+A. I quit and assume I\222m not good at it.
+B. I break the problem down, try another approach, and keep going until I make progress.
+C. I take a short break, then retry with a checklist.
+D. I pause the task and come back only if I have to.
+46. (Grit + Resilience) You receive critical feedback on your project. What do you do first?
+Page 9
+A. I take a short break, then retry with a checklist.
+B. I quit and assume I\222m not good at it.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I pause the task and come back only if I have to.
+47. (Grit + Resilience) You\222ve tried three solutions and none worked. What do you do?
+A. I pause the task and come back only if I have to.
+B. I take a short break, then retry with a checklist.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I quit and assume I\222m not good at it.
+48. (Grit + Resilience) You\222re learning a topic that feels 'too hard' at first. What do you do?
+A. I take a short break, then retry with a checklist.
+B. I break the problem down, try another approach, and keep going until I make progress.
+C. I pause the task and come back only if I have to.
+D. I quit and assume I\222m not good at it.
+49. (Grit + Resilience) You miss a deadline due to life circumstances. What do you do next?
+A. I take a short break, then retry with a checklist.
+B. I break the problem down, try another approach, and keep going until I make progress.
+C. I pause the task and come back only if I have to.
+D. I quit and assume I\222m not good at it.
+50. (Grit + Resilience) Your internet goes down right before class. What do you do?
+A. I quit and assume I\222m not good at it.
+B. I pause the task and come back only if I have to.
+C. I take a short break, then retry with a checklist.
+D. I break the problem down, try another approach, and keep going until I make progress.
+51. (Grit + Resilience) You submit an assignment and get a low score. What do you do?
+A. I take a short break, then retry with a checklist.
+B. I quit and assume I\222m not good at it.
+C. I pause the task and come back only if I have to.
+D. I break the problem down, try another approach, and keep going until I make progress.
+52. (Grit + Resilience) You keep making the same kind of mistake. What do you do?
+A. I take a short break, then retry with a checklist.
+B. I pause the task and come back only if I have to.
+C. I quit and assume I\222m not good at it.
+Page 10
+D. I break the problem down, try another approach, and keep going until I make progress.
+53. (Grit + Resilience) You\222re tired after work but you planned to study. What do you do?
+A. I take a short break, then retry with a checklist.
+B. I quit and assume I\222m not good at it.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I pause the task and come back only if I have to.
+54. (Grit + Resilience) A project requirement changes mid-week. What do you do?
+A. I quit and assume I\222m not good at it.
+B. I take a short break, then retry with a checklist.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I pause the task and come back only if I have to.
+55. (Grit + Resilience) You have a long reading assignment and it\222s boring. What do you do?
+A. I pause the task and come back only if I have to.
+B. I quit and assume I\222m not good at it.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I take a short break, then retry with a checklist.
+56. (Grit + Resilience) Your first idea for a project fails. What do you do?
+A. I break the problem down, try another approach, and keep going until I make progress.
+B. I take a short break, then retry with a checklist.
+C. I quit and assume I\222m not good at it.
+D. I pause the task and come back only if I have to.
+57. (Grit + Resilience) You\222re nervous to present your MVP. What do you do?
+A. I pause the task and come back only if I have to.
+B. I break the problem down, try another approach, and keep going until I make progress.
+C. I take a short break, then retry with a checklist.
+D. I quit and assume I\222m not good at it.
+58. (Grit + Resilience) You\222re learning in public and feel embarrassed by mistakes. What do you
+do?
+A. I pause the task and come back only if I have to.
+B. I take a short break, then retry with a checklist.
+C. I quit and assume I\222m not good at it.
+D. I break the problem down, try another approach, and keep going until I make progress.
+59. (Grit + Resilience) You get rejected from an internship. What do you do?
+Page 11
+A. I take a short break, then retry with a checklist.
+B. I quit and assume I\222m not good at it.
+C. I pause the task and come back only if I have to.
+D. I break the problem down, try another approach, and keep going until I make progress.
+60. (Grit + Resilience) You encounter a confusing API and the docs aren\222t great. What do you
+do?
+A. I break the problem down, try another approach, and keep going until I make progress.
+B. I quit and assume I\222m not good at it.
+C. I take a short break, then retry with a checklist.
+D. I pause the task and come back only if I have to.
+61. (Grit + Resilience) You lose progress due to not saving. What do you do next time?
+A. I pause the task and come back only if I have to.
+B. I quit and assume I\222m not good at it.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I take a short break, then retry with a checklist.
+62. (Grit + Resilience) You get stuck but a mentor isn\222t available immediately. What do you do?
+A. I quit and assume I\222m not good at it.
+B. I break the problem down, try another approach, and keep going until I make progress.
+C. I pause the task and come back only if I have to.
+D. I take a short break, then retry with a checklist.
+63. (Grit + Resilience) You\222re behind in the course by two lessons. What do you do?
+A. I quit and assume I\222m not good at it.
+B. I break the problem down, try another approach, and keep going until I make progress.
+C. I take a short break, then retry with a checklist.
+D. I pause the task and come back only if I have to.
+64. (Grit + Resilience) You can\222t solve a problem alone. What do you do?
+A. I pause the task and come back only if I have to.
+B. I quit and assume I\222m not good at it.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I take a short break, then retry with a checklist.
+65. (Grit + Resilience) Your group disagrees on the direction. What do you do?
+A. I quit and assume I\222m not good at it.
+B. I take a short break, then retry with a checklist.
+Page 12
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I pause the task and come back only if I have to.
+66. (Grit + Resilience) You have to redo work after a review. What do you do?
+A. I quit and assume I\222m not good at it.
+B. I take a short break, then retry with a checklist.
+C. I pause the task and come back only if I have to.
+D. I break the problem down, try another approach, and keep going until I make progress.
+67. (Grit + Resilience) You feel like others are ahead of you. What do you do?
+A. I take a short break, then retry with a checklist.
+B. I break the problem down, try another approach, and keep going until I make progress.
+C. I quit and assume I\222m not good at it.
+D. I pause the task and come back only if I have to.
+68. (Grit + Resilience) You\222re asked to refactor messy code. What do you do?
+A. I quit and assume I\222m not good at it.
+B. I take a short break, then retry with a checklist.
+C. I pause the task and come back only if I have to.
+D. I break the problem down, try another approach, and keep going until I make progress.
+69. (Grit + Resilience) You hit repeated errors during setup. What do you do?
+A. I pause the task and come back only if I have to.
+B. I take a short break, then retry with a checklist.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I quit and assume I\222m not good at it.
+70. (Grit + Resilience) You\222re balancing family responsibilities with class. What do you do?
+A. I take a short break, then retry with a checklist.
+B. I quit and assume I\222m not good at it.
+C. I pause the task and come back only if I have to.
+D. I break the problem down, try another approach, and keep going until I make progress.
+71. (Grit + Resilience) You get a harsh comment online about your project. What do you do?
+A. I break the problem down, try another approach, and keep going until I make progress.
+B. I pause the task and come back only if I have to.
+C. I take a short break, then retry with a checklist.
+D. I quit and assume I\222m not good at it.
+Page 13
+72. (Grit + Resilience) Your MVP demo fails during rehearsal. What do you do?
+A. I take a short break, then retry with a checklist.
+B. I break the problem down, try another approach, and keep going until I make progress.
+C. I quit and assume I\222m not good at it.
+D. I pause the task and come back only if I have to.
+73. (Grit + Resilience) You need 20 hours/week but only have 10 this week. What do you do?
+A. I pause the task and come back only if I have to.
+B. I quit and assume I\222m not good at it.
+C. I take a short break, then retry with a checklist.
+D. I break the problem down, try another approach, and keep going until I make progress.
+74. (Grit + Resilience) You feel discouraged after comparing yourself to others. What do you
+do?
+A. I take a short break, then retry with a checklist.
+B. I pause the task and come back only if I have to.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I quit and assume I\222m not good at it.
+75. (Grit + Resilience) You\222re assigned a long task with many steps. What do you do?
+A. I pause the task and come back only if I have to.
+B. I quit and assume I\222m not good at it.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I take a short break, then retry with a checklist.
+76. (Grit + Resilience) Your app has a bug right before demo day. What do you do?
+A. I quit and assume I\222m not good at it.
+B. I pause the task and come back only if I have to.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I take a short break, then retry with a checklist.
+77. (Grit + Resilience) You realize you misunderstood the instructions. What do you do?
+A. I break the problem down, try another approach, and keep going until I make progress.
+B. I take a short break, then retry with a checklist.
+C. I quit and assume I\222m not good at it.
+D. I pause the task and come back only if I have to.
+78. (Grit + Resilience) You try a new learning strategy and it doesn\222t help. What do you do?
+A. I pause the task and come back only if I have to.
+Page 14
+B. I take a short break, then retry with a checklist.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I quit and assume I\222m not good at it.
+79. (Grit + Resilience) You hit a plateau where improvement feels slow. What do you do?
+A. I break the problem down, try another approach, and keep going until I make progress.
+B. I pause the task and come back only if I have to.
+C. I take a short break, then retry with a checklist.
+D. I quit and assume I\222m not good at it.
+80. (Grit + Resilience) You make a mistake that impacts your team. What do you do?
+A. I pause the task and come back only if I have to.
+B. I quit and assume I\222m not good at it.
+C. I break the problem down, try another approach, and keep going until I make progress.
+D. I take a short break, then retry with a checklist.
+81. (Critical Thinking) You\222re given a requirement. What\222s your first step before building?
+A. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+B. I pick the most common approach and adjust if needed.
+C. I copy a solution without understanding it.
+D. I choose what feels easiest right now.
+82. (Critical Thinking) Two solutions both seem right. How do you choose?
+A. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+B. I pick the most common approach and adjust if needed.
+C. I copy a solution without understanding it.
+D. I choose what feels easiest right now.
+83. (Critical Thinking) A stakeholder says 'users want X.' What do you do?
+A. I choose what feels easiest right now.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I copy a solution without understanding it.
+D. I pick the most common approach and adjust if needed.
+84. (Critical Thinking) You see a chart showing improvement. What do you check?
+A. I choose what feels easiest right now.
+B. I copy a solution without understanding it.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I pick the most common approach and adjust if needed.
+Page 15
+85. (Critical Thinking) You read an article making a big claim. What do you do?
+A. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+B. I pick the most common approach and adjust if needed.
+C. I choose what feels easiest right now.
+D. I copy a solution without understanding it.
+86. (Critical Thinking) You\222re debugging and find multiple possible causes. What do you do?
+A. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+B. I pick the most common approach and adjust if needed.
+C. I copy a solution without understanding it.
+D. I choose what feels easiest right now.
+87. (Critical Thinking) An API response is slow. What do you do first?
+A. I pick the most common approach and adjust if needed.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I copy a solution without understanding it.
+D. I choose what feels easiest right now.
+88. (Critical Thinking) You\222re asked to design a feature. What do you start with?
+A. I pick the most common approach and adjust if needed.
+B. I choose what feels easiest right now.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I copy a solution without understanding it.
+89. (Critical Thinking) You hear 'this is the best framework.' What do you do?
+A. I copy a solution without understanding it.
+B. I pick the most common approach and adjust if needed.
+C. I choose what feels easiest right now.
+D. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+90. (Critical Thinking) Your team is sure about a decision. What do you do to validate it?
+A. I choose what feels easiest right now.
+B. I copy a solution without understanding it.
+C. I pick the most common approach and adjust if needed.
+D. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+91. (Critical Thinking) You\222re reviewing a PR. What do you look for beyond syntax?
+A. I pick the most common approach and adjust if needed.
+Page 16
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I choose what feels easiest right now.
+D. I copy a solution without understanding it.
+92. (Critical Thinking) You notice a metric is trending down. What do you do?
+A. I pick the most common approach and adjust if needed.
+B. I copy a solution without understanding it.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I choose what feels easiest right now.
+93. (Critical Thinking) A user reports a bug but gives little detail. What do you do?
+A. I copy a solution without understanding it.
+B. I choose what feels easiest right now.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I pick the most common approach and adjust if needed.
+94. (Critical Thinking) You\222re asked to estimate how long a task will take. What do you do?
+A. I choose what feels easiest right now.
+B. I pick the most common approach and adjust if needed.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I copy a solution without understanding it.
+95. (Critical Thinking) You find a contradiction in two sources. What do you do?
+A. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+B. I choose what feels easiest right now.
+C. I pick the most common approach and adjust if needed.
+D. I copy a solution without understanding it.
+96. (Critical Thinking) You see a security warning in a dependency. What do you do?
+A. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+B. I pick the most common approach and adjust if needed.
+C. I copy a solution without understanding it.
+D. I choose what feels easiest right now.
+97. (Critical Thinking) You\222re interpreting a requirements doc with gaps. What do you do?
+A. I copy a solution without understanding it.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I pick the most common approach and adjust if needed.
+D. I choose what feels easiest right now.
+Page 17
+98. (Critical Thinking) You\222re choosing a database. What do you consider?
+A. I pick the most common approach and adjust if needed.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I choose what feels easiest right now.
+D. I copy a solution without understanding it.
+99. (Critical Thinking) An experiment result looks too good. What do you suspect?
+A. I choose what feels easiest right now.
+B. I copy a solution without understanding it.
+C. I pick the most common approach and adjust if needed.
+D. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+100. (Critical Thinking) You need to prioritize features. What guides your choice?
+A. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+B. I copy a solution without understanding it.
+C. I pick the most common approach and adjust if needed.
+D. I choose what feels easiest right now.
+101. (Critical Thinking) You\222re told to 'ship fast.' What do you consider first?
+A. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+B. I copy a solution without understanding it.
+C. I pick the most common approach and adjust if needed.
+D. I choose what feels easiest right now.
+102. (Critical Thinking) A teammate says 'it\222s fine.' What do you do?
+A. I copy a solution without understanding it.
+B. I pick the most common approach and adjust if needed.
+C. I choose what feels easiest right now.
+D. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+103. (Critical Thinking) You\222re writing a function. What do you do before coding?
+A. I copy a solution without understanding it.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I choose what feels easiest right now.
+D. I pick the most common approach and adjust if needed.
+104. (Critical Thinking) You\222re looking at logs. What\222s your approach?
+A. I pick the most common approach and adjust if needed.
+Page 18
+B. I copy a solution without understanding it.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I choose what feels easiest right now.
+105. (Critical Thinking) You suspect an edge case. What do you do?
+A. I choose what feels easiest right now.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I pick the most common approach and adjust if needed.
+D. I copy a solution without understanding it.
+106. (Critical Thinking) You\222re evaluating a tutorial. What do you look for?
+A. I choose what feels easiest right now.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I pick the most common approach and adjust if needed.
+D. I copy a solution without understanding it.
+107. (Critical Thinking) You see a failing test. What do you do first?
+A. I copy a solution without understanding it.
+B. I pick the most common approach and adjust if needed.
+C. I choose what feels easiest right now.
+D. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+108. (Critical Thinking) You\222re asked to solve a problem with limited time. What do you do?
+A. I pick the most common approach and adjust if needed.
+B. I choose what feels easiest right now.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I copy a solution without understanding it.
+109. (Critical Thinking) You\222re analyzing user feedback. What do you do?
+A. I choose what feels easiest right now.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I pick the most common approach and adjust if needed.
+D. I copy a solution without understanding it.
+110. (Critical Thinking) You\222re making a data-driven decision. What\222s your step?
+A. I pick the most common approach and adjust if needed.
+B. I choose what feels easiest right now.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I copy a solution without understanding it.
+Page 19
+111. (Critical Thinking) You get an ambiguous error. What do you do?
+A. I copy a solution without understanding it.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I pick the most common approach and adjust if needed.
+D. I choose what feels easiest right now.
+112. (Critical Thinking) You\222re asked to pick KPIs. How do you decide?
+A. I choose what feels easiest right now.
+B. I pick the most common approach and adjust if needed.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I copy a solution without understanding it.
+113. (Critical Thinking) You see correlation in data. What do you avoid?
+A. I pick the most common approach and adjust if needed.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I copy a solution without understanding it.
+D. I choose what feels easiest right now.
+114. (Critical Thinking) A teammate proposes a shortcut. What do you ask?
+A. I choose what feels easiest right now.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I copy a solution without understanding it.
+D. I pick the most common approach and adjust if needed.
+115. (Critical Thinking) You\222re asked to design an API. What do you start with?
+A. I pick the most common approach and adjust if needed.
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I choose what feels easiest right now.
+D. I copy a solution without understanding it.
+116. (Critical Thinking) You need to handle missing data. What do you do?
+A. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+B. I copy a solution without understanding it.
+C. I choose what feels easiest right now.
+D. I pick the most common approach and adjust if needed.
+117. (Critical Thinking) You\222re reading code you didn\222t write. How do you approach it?
+A. I pick the most common approach and adjust if needed.
+Page 20
+B. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+C. I choose what feels easiest right now.
+D. I copy a solution without understanding it.
+118. (Critical Thinking) You\222re asked to review a plan. What do you challenge?
+A. I choose what feels easiest right now.
+B. I pick the most common approach and adjust if needed.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I copy a solution without understanding it.
+119. (Critical Thinking) You\222re planning a release. What do you think through?
+A. I pick the most common approach and adjust if needed.
+B. I choose what feels easiest right now.
+C. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+D. I copy a solution without understanding it.
+120. (Critical Thinking) You\222re troubleshooting production. What\222s your mindset?
+A. I clarify goals, list assumptions, compare options, and choose based on evidence and tradeoffs.
+B. I pick the most common approach and adjust if needed.
+C. I choose what feels easiest right now.
+D. I copy a solution without understanding it.
+121. (Attention to Detail) You\222re about to submit an assignment. What do you do right before
+submitting?
+A. I skip checks to save time.
+B. I do a quick check for obvious issues.
+C. I submit once it works on my machine.
+D. I review against requirements, test edge cases, and verify before submitting.
+122. (Attention to Detail) You\222re writing instructions for users. What do you focus on?
+A. I review against requirements, test edge cases, and verify before submitting.
+B. I submit once it works on my machine.
+C. I skip checks to save time.
+D. I do a quick check for obvious issues.
+123. (Attention to Detail) You\222re implementing a UI form. What do you pay attention to?
+A. I do a quick check for obvious issues.
+B. I submit once it works on my machine.
+C. I skip checks to save time.
+Page 21
+D. I review against requirements, test edge cases, and verify before submitting.
+124. (Attention to Detail) You\222re naming variables and files. What do you do?
+A. I do a quick check for obvious issues.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I submit once it works on my machine.
+D. I skip checks to save time.
+125. (Attention to Detail) You\222re setting up a repo for a team. What do you do?
+A. I skip checks to save time.
+B. I submit once it works on my machine.
+C. I review against requirements, test edge cases, and verify before submitting.
+D. I do a quick check for obvious issues.
+126. (Attention to Detail) You\222re copying data from one place to another. What do you do to
+avoid errors?
+A. I submit once it works on my machine.
+B. I do a quick check for obvious issues.
+C. I review against requirements, test edge cases, and verify before submitting.
+D. I skip checks to save time.
+127. (Attention to Detail) You\222re building a layout. What do you check?
+A. I review against requirements, test edge cases, and verify before submitting.
+B. I do a quick check for obvious issues.
+C. I submit once it works on my machine.
+D. I skip checks to save time.
+128. (Attention to Detail) You\222re writing a README. What do you include?
+A. I submit once it works on my machine.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I skip checks to save time.
+D. I do a quick check for obvious issues.
+129. (Attention to Detail) You\222re using an API. What do you verify?
+A. I submit once it works on my machine.
+B. I do a quick check for obvious issues.
+C. I skip checks to save time.
+D. I review against requirements, test edge cases, and verify before submitting.
+130. (Attention to Detail) You\222re handling user input. What do you prioritize?
+Page 22
+A. I submit once it works on my machine.
+B. I do a quick check for obvious issues.
+C. I review against requirements, test edge cases, and verify before submitting.
+D. I skip checks to save time.
+131. (Attention to Detail) You\222re deploying an app. What do you double-check?
+A. I skip checks to save time.
+B. I do a quick check for obvious issues.
+C. I submit once it works on my machine.
+D. I review against requirements, test edge cases, and verify before submitting.
+132. (Attention to Detail) You\222re looking at an error message. What do you do?
+A. I review against requirements, test edge cases, and verify before submitting.
+B. I submit once it works on my machine.
+C. I skip checks to save time.
+D. I do a quick check for obvious issues.
+133. (Attention to Detail) You\222re creating a checklist for a task. What do you do?
+A. I skip checks to save time.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I submit once it works on my machine.
+D. I do a quick check for obvious issues.
+134. (Attention to Detail) You\222re formatting dates/currency. What do you do?
+A. I submit once it works on my machine.
+B. I do a quick check for obvious issues.
+C. I skip checks to save time.
+D. I review against requirements, test edge cases, and verify before submitting.
+135. (Attention to Detail) You\222re writing tests. What do you include?
+A. I submit once it works on my machine.
+B. I do a quick check for obvious issues.
+C. I skip checks to save time.
+D. I review against requirements, test edge cases, and verify before submitting.
+136. (Attention to Detail) You\222re updating dependencies. What do you do?
+A. I submit once it works on my machine.
+B. I skip checks to save time.
+C. I do a quick check for obvious issues.
+Page 23
+D. I review against requirements, test edge cases, and verify before submitting.
+137. (Attention to Detail) You\222re building a table with pagination. What do you check?
+A. I review against requirements, test edge cases, and verify before submitting.
+B. I submit once it works on my machine.
+C. I do a quick check for obvious issues.
+D. I skip checks to save time.
+138. (Attention to Detail) You\222re working with authentication. What do you verify?
+A. I review against requirements, test edge cases, and verify before submitting.
+B. I submit once it works on my machine.
+C. I skip checks to save time.
+D. I do a quick check for obvious issues.
+139. (Attention to Detail) You\222re creating a design in Figma. What do you check?
+A. I submit once it works on my machine.
+B. I skip checks to save time.
+C. I review against requirements, test edge cases, and verify before submitting.
+D. I do a quick check for obvious issues.
+140. (Attention to Detail) You\222re adding analytics tracking. What do you do?
+A. I do a quick check for obvious issues.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I submit once it works on my machine.
+D. I skip checks to save time.
+141. (Attention to Detail) You\222re setting up environment variables. What do you ensure?
+A. I submit once it works on my machine.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I skip checks to save time.
+D. I do a quick check for obvious issues.
+142. (Attention to Detail) You\222re writing a pull request description. What do you do?
+A. I submit once it works on my machine.
+B. I skip checks to save time.
+C. I do a quick check for obvious issues.
+D. I review against requirements, test edge cases, and verify before submitting.
+143. (Attention to Detail) You\222re documenting an API endpoint. What do you include?
+Page 24
+A. I review against requirements, test edge cases, and verify before submitting.
+B. I do a quick check for obvious issues.
+C. I submit once it works on my machine.
+D. I skip checks to save time.
+144. (Attention to Detail) You\222re preparing a demo. What do you do?
+A. I skip checks to save time.
+B. I submit once it works on my machine.
+C. I do a quick check for obvious issues.
+D. I review against requirements, test edge cases, and verify before submitting.
+145. (Attention to Detail) You\222re editing content for a site. What do you do?
+A. I skip checks to save time.
+B. I do a quick check for obvious issues.
+C. I submit once it works on my machine.
+D. I review against requirements, test edge cases, and verify before submitting.
+146. (Attention to Detail) You\222re working on accessibility. What do you check?
+A. I do a quick check for obvious issues.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I skip checks to save time.
+D. I submit once it works on my machine.
+147. (Attention to Detail) You\222re testing in different browsers. What do you do?
+A. I do a quick check for obvious issues.
+B. I submit once it works on my machine.
+C. I review against requirements, test edge cases, and verify before submitting.
+D. I skip checks to save time.
+148. (Attention to Detail) You\222re validating a form. What do you include?
+A. I skip checks to save time.
+B. I submit once it works on my machine.
+C. I do a quick check for obvious issues.
+D. I review against requirements, test edge cases, and verify before submitting.
+149. (Attention to Detail) You\222re building a responsive layout. What do you do?
+A. I submit once it works on my machine.
+B. I skip checks to save time.
+C. I do a quick check for obvious issues.
+Page 25
+D. I review against requirements, test edge cases, and verify before submitting.
+150. (Attention to Detail) You\222re planning tasks for the week. What do you do?
+A. I skip checks to save time.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I do a quick check for obvious issues.
+D. I submit once it works on my machine.
+151. (Attention to Detail) You\222re cleaning up code. What do you focus on?
+A. I do a quick check for obvious issues.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I submit once it works on my machine.
+D. I skip checks to save time.
+152. (Attention to Detail) You\222re importing a library. What do you do first?
+A. I submit once it works on my machine.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I do a quick check for obvious issues.
+D. I skip checks to save time.
+153. (Attention to Detail) You\222re handling file uploads. What do you consider?
+A. I review against requirements, test edge cases, and verify before submitting.
+B. I submit once it works on my machine.
+C. I skip checks to save time.
+D. I do a quick check for obvious issues.
+154. (Attention to Detail) You\222re making a chart. What do you verify?
+A. I submit once it works on my machine.
+B. I skip checks to save time.
+C. I review against requirements, test edge cases, and verify before submitting.
+D. I do a quick check for obvious issues.
+155. (Attention to Detail) You\222re shipping a hotfix. What do you do?
+A. I skip checks to save time.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I submit once it works on my machine.
+D. I do a quick check for obvious issues.
+156. (Attention to Detail) You\222re reviewing a teammate\222s work. What do you do?
+Page 26
+A. I do a quick check for obvious issues.
+B. I review against requirements, test edge cases, and verify before submitting.
+C. I skip checks to save time.
+D. I submit once it works on my machine.
+157. (Attention to Detail) You\222re managing a backlog item. What do you do?
+A. I do a quick check for obvious issues.
+B. I skip checks to save time.
+C. I submit once it works on my machine.
+D. I review against requirements, test edge cases, and verify before submitting.
+158. (Attention to Detail) You\222re writing an email update. What do you do?
+A. I do a quick check for obvious issues.
+B. I skip checks to save time.
+C. I review against requirements, test edge cases, and verify before submitting.
+D. I submit once it works on my machine.
+159. (Attention to Detail) You\222re recording meeting notes. What do you do?
+A. I review against requirements, test edge cases, and verify before submitting.
+B. I skip checks to save time.
+C. I do a quick check for obvious issues.
+D. I submit once it works on my machine.
+160. (Attention to Detail) You\222re finalizing a portfolio project. What do you do?
+A. I submit once it works on my machine.
+B. I skip checks to save time.
+C. I do a quick check for obvious issues.
+D. I review against requirements, test edge cases, and verify before submitting.
+161. (Growth Mindset + Coachability) You receive feedback that your project is confusing. What
+do you do?
+A. I argue and dismiss the feedback.
+B. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+C. I apply some feedback if it\222s easy and move on.
+D. I feel discouraged and avoid revisiting it.
+162. (Growth Mindset + Coachability) A mentor points out a repeated mistake. What do you do?
+A. I feel discouraged and avoid revisiting it.
+B. I apply some feedback if it\222s easy and move on.
+Page 27
+C. I argue and dismiss the feedback.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+163. (Growth Mindset + Coachability) You\222re asked to learn a new tool quickly. What do you do?
+A. I apply some feedback if it\222s easy and move on.
+B. I argue and dismiss the feedback.
+C. I feel discouraged and avoid revisiting it.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+164. (Growth Mindset + Coachability) Your first draft gets a lot of edits. What\222s your response?
+A. I apply some feedback if it\222s easy and move on.
+B. I feel discouraged and avoid revisiting it.
+C. I argue and dismiss the feedback.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+165. (Growth Mindset + Coachability) You disagree with feedback. What do you do?
+A. I argue and dismiss the feedback.
+B. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+C. I apply some feedback if it\222s easy and move on.
+D. I feel discouraged and avoid revisiting it.
+166. (Growth Mindset + Coachability) You notice you avoid certain tasks. What do you do?
+A. I feel discouraged and avoid revisiting it.
+B. I argue and dismiss the feedback.
+C. I apply some feedback if it\222s easy and move on.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+167. (Growth Mindset + Coachability) You\222re told your code is hard to read. What do you do
+next?
+A. I argue and dismiss the feedback.
+B. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+C. I feel discouraged and avoid revisiting it.
+D. I apply some feedback if it\222s easy and move on.
+168. (Growth Mindset + Coachability) You get a suggestion to simplify your design. What do
+you do?
+A. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+B. I apply some feedback if it\222s easy and move on.
+C. I feel discouraged and avoid revisiting it.
+Page 28
+D. I argue and dismiss the feedback.
+169. (Growth Mindset + Coachability) A peer offers help. What do you do?
+A. I apply some feedback if it\222s easy and move on.
+B. I feel discouraged and avoid revisiting it.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+D. I argue and dismiss the feedback.
+170. (Growth Mindset + Coachability) You\222re asked to do a retrospective. What do you focus
+on?
+A. I argue and dismiss the feedback.
+B. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+C. I feel discouraged and avoid revisiting it.
+D. I apply some feedback if it\222s easy and move on.
+171. (Growth Mindset + Coachability) You get a code review with many comments. What do you
+do?
+A. I argue and dismiss the feedback.
+B. I feel discouraged and avoid revisiting it.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+D. I apply some feedback if it\222s easy and move on.
+172. (Growth Mindset + Coachability) You\222re assigned a topic you\222re weak at. What do you do?
+A. I apply some feedback if it\222s easy and move on.
+B. I argue and dismiss the feedback.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+D. I feel discouraged and avoid revisiting it.
+173. (Growth Mindset + Coachability) You mess up during a presentation. What do you do
+afterward?
+A. I apply some feedback if it\222s easy and move on.
+B. I argue and dismiss the feedback.
+C. I feel discouraged and avoid revisiting it.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+174. (Growth Mindset + Coachability) You receive feedback late in the process. What do you
+do?
+A. I apply some feedback if it\222s easy and move on.
+B. I argue and dismiss the feedback.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+Page 29
+D. I feel discouraged and avoid revisiting it.
+175. (Growth Mindset + Coachability) You\222re asked to mentor someone newer than you. What
+do you do?
+A. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+B. I apply some feedback if it\222s easy and move on.
+C. I argue and dismiss the feedback.
+D. I feel discouraged and avoid revisiting it.
+176. (Growth Mindset + Coachability) You realize your approach is inefficient. What do you do?
+A. I apply some feedback if it\222s easy and move on.
+B. I argue and dismiss the feedback.
+C. I feel discouraged and avoid revisiting it.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+177. (Growth Mindset + Coachability) You\222re told to 'show your work' more. What do you do?
+A. I apply some feedback if it\222s easy and move on.
+B. I feel discouraged and avoid revisiting it.
+C. I argue and dismiss the feedback.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+178. (Growth Mindset + Coachability) You get feedback to improve your communication. What
+do you do?
+A. I argue and dismiss the feedback.
+B. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+C. I feel discouraged and avoid revisiting it.
+D. I apply some feedback if it\222s easy and move on.
+179. (Growth Mindset + Coachability) You are corrected publicly in class. What do you do?
+A. I argue and dismiss the feedback.
+B. I feel discouraged and avoid revisiting it.
+C. I apply some feedback if it\222s easy and move on.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+180. (Growth Mindset + Coachability) You are advised to change your study routine. What do
+you do?
+A. I feel discouraged and avoid revisiting it.
+B. I apply some feedback if it\222s easy and move on.
+C. I argue and dismiss the feedback.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+Page 30
+181. (Growth Mindset + Coachability) You get a bug report from a user. What do you do?
+A. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+B. I argue and dismiss the feedback.
+C. I apply some feedback if it\222s easy and move on.
+D. I feel discouraged and avoid revisiting it.
+182. (Growth Mindset + Coachability) Your MVP is missing key features. What do you do?
+A. I feel discouraged and avoid revisiting it.
+B. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+C. I argue and dismiss the feedback.
+D. I apply some feedback if it\222s easy and move on.
+183. (Growth Mindset + Coachability) You receive positive feedback. What do you do with it?
+A. I apply some feedback if it\222s easy and move on.
+B. I feel discouraged and avoid revisiting it.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+D. I argue and dismiss the feedback.
+184. (Growth Mindset + Coachability) You learn you used a wrong assumption. What do you
+do?
+A. I argue and dismiss the feedback.
+B. I apply some feedback if it\222s easy and move on.
+C. I feel discouraged and avoid revisiting it.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+185. (Growth Mindset + Coachability) You\222re asked to set goals for the term. What do you do?
+A. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+B. I argue and dismiss the feedback.
+C. I apply some feedback if it\222s easy and move on.
+D. I feel discouraged and avoid revisiting it.
+186. (Growth Mindset + Coachability) You struggle with time management. What do you do?
+A. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+B. I apply some feedback if it\222s easy and move on.
+C. I feel discouraged and avoid revisiting it.
+D. I argue and dismiss the feedback.
+187. (Growth Mindset + Coachability) You\222re given a rubric and you fall short. What do you do?
+Page 31
+A. I apply some feedback if it\222s easy and move on.
+B. I argue and dismiss the feedback.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+D. I feel discouraged and avoid revisiting it.
+188. (Growth Mindset + Coachability) You get advice that conflicts with your preference. What
+do you do?
+A. I feel discouraged and avoid revisiting it.
+B. I apply some feedback if it\222s easy and move on.
+C. I argue and dismiss the feedback.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+189. (Growth Mindset + Coachability) A teacher suggests you pair program more. What do you
+do?
+A. I argue and dismiss the feedback.
+B. I feel discouraged and avoid revisiting it.
+C. I apply some feedback if it\222s easy and move on.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+190. (Growth Mindset + Coachability) You notice you get defensive sometimes. What do you
+do?
+A. I apply some feedback if it\222s easy and move on.
+B. I argue and dismiss the feedback.
+C. I feel discouraged and avoid revisiting it.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+191. (Growth Mindset + Coachability) You receive 'this needs polish' feedback. What do you
+do?
+A. I apply some feedback if it\222s easy and move on.
+B. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+C. I feel discouraged and avoid revisiting it.
+D. I argue and dismiss the feedback.
+192. (Growth Mindset + Coachability) You\222re told your solution works but isn\222t scalable. What
+do you do?
+A. I feel discouraged and avoid revisiting it.
+B. I apply some feedback if it\222s easy and move on.
+C. I argue and dismiss the feedback.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+Page 32
+193. (Growth Mindset + Coachability) You\222re invited to office hours. What do you do?
+A. I apply some feedback if it\222s easy and move on.
+B. I feel discouraged and avoid revisiting it.
+C. I argue and dismiss the feedback.
+D. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+194. (Growth Mindset + Coachability) You get new information that changes the project
+direction. What do you do?
+A. I argue and dismiss the feedback.
+B. I apply some feedback if it\222s easy and move on.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+D. I feel discouraged and avoid revisiting it.
+195. (Growth Mindset + Coachability) You\222re asked to reflect on a failure. What do you do?
+A. I feel discouraged and avoid revisiting it.
+B. I argue and dismiss the feedback.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+D. I apply some feedback if it\222s easy and move on.
+196. (Growth Mindset + Coachability) You receive feedback on your portfolio. What do you do?
+A. I argue and dismiss the feedback.
+B. I apply some feedback if it\222s easy and move on.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+D. I feel discouraged and avoid revisiting it.
+197. (Growth Mindset + Coachability) You\222re asked to improve your interview answers. What do
+you do?
+A. I feel discouraged and avoid revisiting it.
+B. I apply some feedback if it\222s easy and move on.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+D. I argue and dismiss the feedback.
+198. (Growth Mindset + Coachability) You\222re told you\222re improving slowly. What do you do?
+A. I argue and dismiss the feedback.
+B. I feel discouraged and avoid revisiting it.
+C. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+D. I apply some feedback if it\222s easy and move on.
+199. (Growth Mindset + Coachability) You\222re encouraged to take more risks. What do you do?
+Page 33
+A. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+B. I feel discouraged and avoid revisiting it.
+C. I argue and dismiss the feedback.
+D. I apply some feedback if it\222s easy and move on.
+200. (Growth Mindset + Coachability) You\222re asked to keep a learning log. What do you do?
+A. I thank them, ask clarifying questions, apply the feedback, and track what I learned.
+B. I argue and dismiss the feedback.
+C. I apply some feedback if it\222s easy and move on.
+D. I feel discouraged and avoid revisiting it.
+Page 34
+Answer Key & Scoring Reference
+For internal use (e.g., grading or automated scoring).
+Q#
+Trait
+Best
+A
+B
+C
+D
+1
+Curiosity
+C
+0
+2
+3
+1
+2
+Curiosity
+B
+1
+3
+2
+0
+3
+Curiosity
+B
+2
+3
+0
+1
+4
+Curiosity
+D
+1
+0
+2
+3
+5
+Curiosity
+B
+0
+3
+2
+1
+6
+Curiosity
+D
+1
+0
+2
+3
+7
+Curiosity
+D
+0
+2
+1
+3
+8
+Curiosity
+B
+0
+3
+1
+2
+9
+Curiosity
+C
+1
+0
+3
+2
+10
+Curiosity
+B
+2
+3
+1
+0
+11
+Curiosity
+C
+0
+2
+3
+1
+12
+Curiosity
+D
+2
+0
+1
+3
+13
+Curiosity
+B
+1
+3
+0
+2
+14
+Curiosity
+A
+3
+1
+0
+2
+15
+Curiosity
+B
+2
+3
+1
+0
+16
+Curiosity
+C
+0
+2
+3
+1
+17
+Curiosity
+C
+0
+1
+3
+2
+18
+Curiosity
+A
+3
+1
+0
+2
+19
+Curiosity
+D
+0
+2
+1
+3
+20
+Curiosity
+D
+0
+2
+1
+3
+21
+Curiosity
+D
+1
+0
+2
+3
+22
+Curiosity
+A
+3
+2
+1
+0
+23
+Curiosity
+D
+1
+2
+0
+3
+24
+Curiosity
+D
+1
+0
+2
+3
+25
+Curiosity
+A
+3
+2
+0
+1
+26
+Curiosity
+A
+3
+0
+2
+1
+27
+Curiosity
+D
+1
+2
+0
+3
+28
+Curiosity
+A
+3
+2
+1
+0
+29
+Curiosity
+A
+3
+0
+1
+2
+30
+Curiosity
+A
+3
+1
+0
+2
+31
+Curiosity
+B
+2
+3
+0
+1
+32
+Curiosity
+B
+1
+3
+0
+2
+33
+Curiosity
+D
+1
+0
+2
+3
+Page 35
+34
+Curiosity
+B
+1
+3
+2
+0
+35
+Curiosity
+B
+1
+3
+2
+0
+36
+Curiosity
+A
+3
+2
+0
+1
+37
+Curiosity
+C
+0
+2
+3
+1
+38
+Curiosity
+B
+2
+3
+0
+1
+Page 36
+Q#
+Trait
+Best
+A
+B
+C
+D
+39
+Curiosity
+C
+2
+1
+3
+0
+40
+Curiosity
+C
+1
+0
+3
+2
+41
+Grit + Resilience
+B
+1
+3
+0
+2
+42
+Grit + Resilience
+D
+2
+1
+0
+3
+43
+Grit + Resilience
+A
+3
+2
+1
+0
+44
+Grit + Resilience
+D
+1
+0
+2
+3
+45
+Grit + Resilience
+B
+0
+3
+2
+1
+46
+Grit + Resilience
+C
+2
+0
+3
+1
+47
+Grit + Resilience
+C
+1
+2
+3
+0
+48
+Grit + Resilience
+B
+2
+3
+1
+0
+49
+Grit + Resilience
+B
+2
+3
+1
+0
+50
+Grit + Resilience
+D
+0
+1
+2
+3
+51
+Grit + Resilience
+D
+2
+0
+1
+3
+52
+Grit + Resilience
+D
+2
+1
+0
+3
+53
+Grit + Resilience
+C
+2
+0
+3
+1
+54
+Grit + Resilience
+C
+0
+2
+3
+1
+55
+Grit + Resilience
+C
+1
+0
+3
+2
+56
+Grit + Resilience
+A
+3
+2
+0
+1
+57
+Grit + Resilience
+B
+1
+3
+2
+0
+58
+Grit + Resilience
+D
+1
+2
+0
+3
+59
+Grit + Resilience
+D
+2
+0
+1
+3
+60
+Grit + Resilience
+A
+3
+0
+2
+1
+61
+Grit + Resilience
+C
+1
+0
+3
+2
+62
+Grit + Resilience
+B
+0
+3
+1
+2
+63
+Grit + Resilience
+B
+0
+3
+2
+1
+64
+Grit + Resilience
+C
+1
+0
+3
+2
+65
+Grit + Resilience
+C
+0
+2
+3
+1
+66
+Grit + Resilience
+D
+0
+2
+1
+3
+67
+Grit + Resilience
+B
+2
+3
+0
+1
+68
+Grit + Resilience
+D
+0
+2
+1
+3
+69
+Grit + Resilience
+C
+1
+2
+3
+0
+70
+Grit + Resilience
+D
+2
+0
+1
+3
+71
+Grit + Resilience
+A
+3
+1
+2
+0
+72
+Grit + Resilience
+B
+2
+3
+0
+1
+73
+Grit + Resilience
+D
+1
+0
+2
+3
+74
+Grit + Resilience
+C
+2
+1
+3
+0
+Page 37
+75
+Grit + Resilience
+C
+1
+0
+3
+2
+76
+Grit + Resilience
+C
+0
+1
+3
+2
+Page 38
+Q#
+Trait
+Best
+A
+B
+C
+D
+77
+Grit + Resilience
+A
+3
+2
+0
+1
+78
+Grit + Resilience
+C
+1
+2
+3
+0
+79
+Grit + Resilience
+A
+3
+1
+2
+0
+80
+Grit + Resilience
+C
+1
+0
+3
+2
+81
+Critical Thinking
+A
+3
+2
+0
+1
+82
+Critical Thinking
+A
+3
+2
+0
+1
+83
+Critical Thinking
+B
+1
+3
+0
+2
+84
+Critical Thinking
+C
+1
+0
+3
+2
+85
+Critical Thinking
+A
+3
+2
+1
+0
+86
+Critical Thinking
+A
+3
+2
+0
+1
+87
+Critical Thinking
+B
+2
+3
+0
+1
+88
+Critical Thinking
+C
+2
+1
+3
+0
+89
+Critical Thinking
+D
+0
+2
+1
+3
+90
+Critical Thinking
+D
+1
+0
+2
+3
+91
+Critical Thinking
+B
+2
+3
+1
+0
+92
+Critical Thinking
+C
+2
+0
+3
+1
+93
+Critical Thinking
+C
+0
+1
+3
+2
+94
+Critical Thinking
+C
+1
+2
+3
+0
+95
+Critical Thinking
+A
+3
+1
+2
+0
+96
+Critical Thinking
+A
+3
+2
+0
+1
+97
+Critical Thinking
+B
+0
+3
+2
+1
+98
+Critical Thinking
+B
+2
+3
+1
+0
+99
+Critical Thinking
+D
+1
+0
+2
+3
+100
+Critical Thinking
+A
+3
+0
+2
+1
+101
+Critical Thinking
+A
+3
+0
+2
+1
+102
+Critical Thinking
+D
+0
+2
+1
+3
+103
+Critical Thinking
+B
+0
+3
+1
+2
+104
+Critical Thinking
+C
+2
+0
+3
+1
+105
+Critical Thinking
+B
+1
+3
+2
+0
+106
+Critical Thinking
+B
+1
+3
+2
+0
+107
+Critical Thinking
+D
+0
+2
+1
+3
+108
+Critical Thinking
+C
+2
+1
+3
+0
+109
+Critical Thinking
+B
+1
+3
+2
+0
+110
+Critical Thinking
+C
+2
+1
+3
+0
+111
+Critical Thinking
+B
+0
+3
+2
+1
+112
+Critical Thinking
+C
+1
+2
+3
+0
+Page 39
+113
+Critical Thinking
+B
+2
+3
+0
+1
+114
+Critical Thinking
+B
+1
+3
+0
+2
+Page 40
+Q#
+Trait
+Best
+A
+B
+C
+D
+115
+Critical Thinking
+B
+2
+3
+1
+0
+116
+Critical Thinking
+A
+3
+0
+1
+2
+117
+Critical Thinking
+B
+2
+3
+1
+0
+118
+Critical Thinking
+C
+1
+2
+3
+0
+119
+Critical Thinking
+C
+2
+1
+3
+0
+120
+Critical Thinking
+A
+3
+2
+1
+0
+121
+Attention to Detail
+D
+0
+2
+1
+3
+122
+Attention to Detail
+A
+3
+1
+0
+2
+123
+Attention to Detail
+D
+2
+1
+0
+3
+124
+Attention to Detail
+B
+2
+3
+1
+0
+125
+Attention to Detail
+C
+0
+1
+3
+2
+126
+Attention to Detail
+C
+1
+2
+3
+0
+127
+Attention to Detail
+A
+3
+2
+1
+0
+128
+Attention to Detail
+B
+1
+3
+0
+2
+129
+Attention to Detail
+D
+1
+2
+0
+3
+130
+Attention to Detail
+C
+1
+2
+3
+0
+131
+Attention to Detail
+D
+0
+2
+1
+3
+132
+Attention to Detail
+A
+3
+1
+0
+2
+133
+Attention to Detail
+B
+0
+3
+1
+2
+134
+Attention to Detail
+D
+1
+2
+0
+3
+135
+Attention to Detail
+D
+1
+2
+0
+3
+136
+Attention to Detail
+D
+1
+0
+2
+3
+137
+Attention to Detail
+A
+3
+1
+2
+0
+138
+Attention to Detail
+A
+3
+1
+0
+2
+139
+Attention to Detail
+C
+1
+0
+3
+2
+140
+Attention to Detail
+B
+2
+3
+1
+0
+141
+Attention to Detail
+B
+1
+3
+0
+2
+142
+Attention to Detail
+D
+1
+0
+2
+3
+143
+Attention to Detail
+A
+3
+2
+1
+0
+144
+Attention to Detail
+D
+0
+1
+2
+3
+145
+Attention to Detail
+D
+0
+2
+1
+3
+146
+Attention to Detail
+B
+2
+3
+0
+1
+147
+Attention to Detail
+C
+2
+1
+3
+0
+148
+Attention to Detail
+D
+0
+1
+2
+3
+149
+Attention to Detail
+D
+1
+0
+2
+3
+150
+Attention to Detail
+B
+0
+3
+2
+1
+Page 41
+151
+Attention to Detail
+B
+2
+3
+1
+0
+152
+Attention to Detail
+B
+1
+3
+2
+0
+Page 42
+Q#
+Trait
+Best
+A
+B
+C
+D
+153
+Attention to Detail
+A
+3
+1
+0
+2
+154
+Attention to Detail
+C
+1
+0
+3
+2
+155
+Attention to Detail
+B
+0
+3
+1
+2
+156
+Attention to Detail
+B
+2
+3
+0
+1
+157
+Attention to Detail
+D
+2
+0
+1
+3
+158
+Attention to Detail
+C
+2
+0
+3
+1
+159
+Attention to Detail
+A
+3
+0
+2
+1
+160
+Attention to Detail
+D
+1
+0
+2
+3
+161
+Growth Mindset + Coachability
+B
+0
+3
+2
+1
+162
+Growth Mindset + Coachability
+D
+1
+2
+0
+3
+163
+Growth Mindset + Coachability
+D
+2
+0
+1
+3
+164
+Growth Mindset + Coachability
+D
+2
+1
+0
+3
+165
+Growth Mindset + Coachability
+B
+0
+3
+2
+1
+166
+Growth Mindset + Coachability
+D
+1
+0
+2
+3
+167
+Growth Mindset + Coachability
+B
+0
+3
+1
+2
+168
+Growth Mindset + Coachability
+A
+3
+2
+1
+0
+169
+Growth Mindset + Coachability
+C
+2
+1
+3
+0
+170
+Growth Mindset + Coachability
+B
+0
+3
+1
+2
+171
+Growth Mindset + Coachability
+C
+0
+1
+3
+2
+172
+Growth Mindset + Coachability
+C
+2
+0
+3
+1
+173
+Growth Mindset + Coachability
+D
+2
+0
+1
+3
+174
+Growth Mindset + Coachability
+C
+2
+0
+3
+1
+175
+Growth Mindset + Coachability
+A
+3
+2
+0
+1
+176
+Growth Mindset + Coachability
+D
+2
+0
+1
+3
+177
+Growth Mindset + Coachability
+D
+2
+1
+0
+3
+178
+Growth Mindset + Coachability
+B
+0
+3
+1
+2
+179
+Growth Mindset + Coachability
+D
+0
+1
+2
+3
+180
+Growth Mindset + Coachability
+D
+1
+2
+0
+3
+181
+Growth Mindset + Coachability
+A
+3
+0
+2
+1
+182
+Growth Mindset + Coachability
+B
+1
+3
+0
+2
+183
+Growth Mindset + Coachability
+C
+2
+1
+3
+0
+184
+Growth Mindset + Coachability
+D
+0
+2
+1
+3
+185
+Growth Mindset + Coachability
+A
+3
+0
+2
+1
+186
+Growth Mindset + Coachability
+A
+3
+2
+1
+0
+187
+Growth Mindset + Coachability
+C
+2
+0
+3
+1
+188
+Growth Mindset + Coachability
+D
+1
+2
+0
+3
+Page 43
+189
+Growth Mindset + Coachability
+D
+0
+1
+2
+3
+190
+Growth Mindset + Coachability
+D
+2
+0
+1
+3
+Page 44
+Q#
+Trait
+Best
+A
+B
+C
+D
+191
+Growth Mindset + Coachability
+B
+2
+3
+1
+0
+192
+Growth Mindset + Coachability
+D
+1
+2
+0
+3
+193
+Growth Mindset + Coachability
+D
+2
+1
+0
+3
+194
+Growth Mindset + Coachability
+C
+0
+2
+3
+1
+195
+Growth Mindset + Coachability
+C
+1
+0
+3
+2
+196
+Growth Mindset + Coachability
+C
+0
+2
+3
+1
+197
+Growth Mindset + Coachability
+C
+1
+2
+3
+0
+198
+Growth Mindset + Coachability
+C
+0
+1
+3
+2
+199
+Growth Mindset + Coachability
+A
+3
+1
+0
+2
+200
+Growth Mindset + Coachability
+A
+3
+0
+2
+1
