@@ -24,12 +24,12 @@ Full-stack assessment platform for `www.prework.outcomeschool.org`.
 
 ## Project Structure
 
-- `backend`: Express API + MongoDB models + scoring logic
-- `frontend`: React app with Redux state management
+- `preworkBackend`: Express API + MongoDB models + scoring logic
+- `preworkFrontend`: React app with Redux state management
 
 ## Backend Setup
 
-1. `cd backend`
+1. `cd preworkBackend`
 2. `cp .env.example .env`
 3. Update `.env` values.
 4. Install dependencies: `npm install`
@@ -42,7 +42,7 @@ API runs at `http://localhost:5000` by default.
 
 ## Frontend Setup
 
-1. `cd frontend`
+1. `cd preworkFrontend`
 2. `cp .env.example .env`
 3. Install dependencies: `npm install`
 4. Run app: `npm run dev`
@@ -71,8 +71,8 @@ Frontend runs at `http://localhost:5173` by default.
 
 ## Question Dataset
 
-- Extracted questions file: `backend/src/seed/questions.json`
-- Seed loader: `backend/src/seed/seedQuestions.js`
+- Extracted questions file: `preworkBackend/src/seed/questions.json`
+- Seed loader: `preworkBackend/src/seed/seedQuestions.js`
 - Dataset includes exactly 200 questions (40 per core area).
 - Option scores per question are mapped from the PDF's embedded answer-key table (`A/B/C/D` weighted values).
 
