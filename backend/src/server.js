@@ -11,20 +11,7 @@ import { errorHandler, notFound } from './middleware/errorMiddleware.js';
 
 const app = express();
 
-app.use(
-  cors({
-    origin: (origin, callback) => {
-      // Allow requests with no origin (like mobile apps or curl) 
-      // or those that match our expected domain/subdomains
-      if (!origin || origin.includes('vercel.app') || origin === env.clientUrl) {
-        callback(null, true);
-      } else {
-        callback(new Error('Not allowed by CORS'));
-      }
-    },
-    credentials: true
-  })
-);
+app.use(cors({ origin: '*' }));
 app.use(helmet());
 app.use(express.json());
 app.use(morgan('dev'));
