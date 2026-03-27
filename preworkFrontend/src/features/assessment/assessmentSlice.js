@@ -1,6 +1,18 @@
 import { createAsyncThunk, createSlice } from '@reduxjs/toolkit';
 import api from '../../utils/api';
 
+const toErrorPayload = (err, fallbackMessage) => {
+  const resp = err.response;
+  if (resp) {
+    return {
+      status: resp.status,
+      message: resp.data?.message || fallbackMessage,
+      attemptId: resp.data?.attemptId
+    };
+  }
+  return { status: null, message: fallbackMessage, attemptId: null };
+};
+
 const initialState = {
   attemptId: null,
   page: 1,
@@ -46,7 +58,7 @@ export const fetchPage = createAsyncThunk(
       const { data } = await api.get(`/assessment/attempt/${attemptId}/page?page=${page}`);
       return data;
     } catch (err) {
-      return thunkApi.rejectWithValue(err.response?.data?.message || 'Unable to fetch question');
+      return thunkApi.rejectWithValue(toErrorPayload(err, 'Unable to fetch question'));
     }
   }
 );
@@ -70,7 +82,7 @@ export const submitAssessment = createAsyncThunk(
       const { data } = await api.post(`/assessment/attempt/${attemptId}/submit`);
       return data;
     } catch (err) {
-      return thunkApi.rejectWithValue(err.response?.data?.message || 'Unable to submit assessment');
+      return thunkApi.rejectWithValue(toErrorPayload(err, 'Unable to submit assessment'));
     }
   }
 );
@@ -148,7 +160,7 @@ const assessmentSlice = createSlice({
       })
       .addCase(fetchPage.rejected, (state, action) => {
         state.loading = false;
-        state.error = action.payload;
+        state.error = action.payload?.message || action.payload || 'Unable to fetch question';
       })
       .addCase(saveAnswer.fulfilled, (state, action) => {
         state.selectedValue = action.payload;
@@ -163,7 +175,7 @@ const assessmentSlice = createSlice({
         state.error = action.payload;
       })
       .addCase(submitAssessment.rejected, (state, action) => {
-        state.error = action.payload;
+        state.error = action.payload?.message || action.payload || 'Unable to submit assessment';
       });
   }
 });

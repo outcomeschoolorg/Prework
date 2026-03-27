@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
 import TimerBadge from '../components/TimerBadge';
@@ -27,6 +27,24 @@ export default function AssessmentPage() {
     alreadyAttempted,
     completedAttemptId
   } = useSelector((s) => s.assessment);
+  const [selectedOptionIndex, setSelectedOptionIndex] = useState(null);
+
+  const effectiveSelectedOptionIndex = useMemo(() => {
+    if (selectedOptionIndex != null) return selectedOptionIndex;
+    if (!question?.options || selectedValue == null) return null;
+    const idx = question.options.findIndex((opt) => opt.value === selectedValue);
+    return idx >= 0 ? idx : null;
+  }, [question?.options, selectedOptionIndex, selectedValue]);
+
+  const getCompletedAttemptId = (payload, fallbackAttemptId) => {
+    if (payload?.status === 410 && payload?.attemptId) {
+      return payload.attemptId;
+    }
+    if (payload?.attemptId) {
+      return payload.attemptId;
+    }
+    return fallbackAttemptId;
+  };
 
   useEffect(() => {
     let timer;
@@ -59,7 +77,10 @@ export default function AssessmentPage() {
   useEffect(() => {
     if (remainingSeconds === 0 && attemptId) {
       dispatch(submitAssessment({ attemptId })).then((res) => {
-        if (!res.error) navigate(`/result/${attemptId}`);
+        const completedAttemptId = getCompletedAttemptId(res.payload, attemptId);
+        if (!res.error || completedAttemptId) {
+          navigate(`/result/${completedAttemptId}`);
+        }
       });
     }
   }, [attemptId, dispatch, navigate, remainingSeconds]);
@@ -69,9 +90,18 @@ export default function AssessmentPage() {
     dispatch(saveAnswer({ attemptId, questionId: question._id, selectedValue: value }));
   };
 
+  useEffect(() => {
+    // Reset local option tracking when question changes; fallback comes from selectedValue.
+    setSelectedOptionIndex(null);
+  }, [question?._id]);
+
   const goToPage = async (targetPage) => {
     if (!attemptId) return;
-    await dispatch(fetchPage({ attemptId, page: targetPage }));
+    const res = await dispatch(fetchPage({ attemptId, page: targetPage }));
+    const completedAttemptId = getCompletedAttemptId(res.payload, attemptId);
+    if (res.error && completedAttemptId) {
+      navigate(`/result/${completedAttemptId}`);
+    }
   };
 
   const onSubmit = async () => {
@@ -79,8 +109,9 @@ export default function AssessmentPage() {
     if (!ok) return;
 
     const res = await dispatch(submitAssessment({ attemptId }));
-    if (!res.error) {
-      navigate(`/result/${attemptId}`);
+    const completedAttemptId = getCompletedAttemptId(res.payload, attemptId);
+    if (!res.error || completedAttemptId) {
+      navigate(`/result/${completedAttemptId}`);
     }
   };
 
@@ -123,17 +154,20 @@ export default function AssessmentPage() {
         <h2 className="text-lg font-semibold text-slate-900">{question?.prompt}</h2>
 
         <div className="mt-5 space-y-2">
-          {question?.options.map((opt) => (
+          {question?.options.map((opt, idx) => (
             <label
-              key={opt.value}
+              key={`${question?._id}-${idx}`}
               className={`flex cursor-pointer items-center gap-3 rounded border p-3 ${
-                selectedValue === opt.value ? 'border-brand-600 bg-brand-50' : 'border-slate-200'
+                effectiveSelectedOptionIndex === idx ? 'border-brand-600 bg-brand-50' : 'border-slate-200'
               }`}
             >
               <input
                 type="radio"
-                checked={selectedValue === opt.value}
-                onChange={() => handleSelect(opt.value)}
+                checked={effectiveSelectedOptionIndex === idx}
+                onChange={() => {
+                  setSelectedOptionIndex(idx);
+                  handleSelect(opt.value);
+                }}
               />
               <span>{opt.text}</span>
             </label>
@@ -153,7 +187,7 @@ export default function AssessmentPage() {
 
           {page < totalPages ? (
             <button
-              disabled={selectedValue == null}
+              disabled={effectiveSelectedOptionIndex == null}
               onClick={() => goToPage(page + 1)}
               className="rounded bg-brand-700 px-4 py-2 text-white disabled:opacity-50"
             >
@@ -161,7 +195,7 @@ export default function AssessmentPage() {
             </button>
           ) : (
             <button
-              disabled={selectedValue == null}
+              disabled={effectiveSelectedOptionIndex == null}
               onClick={onSubmit}
               className="rounded bg-emerald-600 px-4 py-2 text-white disabled:opacity-50"
             >
