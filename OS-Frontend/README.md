@@ -27,22 +27,29 @@ Frontend scaffold for the `OS-Backend-` Node API in this repo.
 ## Setup
 
 1. Install dependencies:
+
 ```bash
 cd OS-Frontend
 npm install
 ```
+
 2. Configure environment:
+
 ```bash
 cp .env.example .env
 ```
+
 3. Start app:
+
 ```bash
 npm run dev
 ```
 
 ## Environment
 
-- `VITE_API_BASE_URL` (default: `http://localhost:5000`)
+- Local development uses `.env` (copy `.env.example` to `.env`); its default backend URL is `http://localhost:5001`.
+- Production builds use `.env.production`, configured for `https://os-backend-pjbn.onrender.com`.
+- Set `VITE_API_BASE_URL` in the frontend hosting provider's build environment if you manage production variables there.
 
 ## Backend integration notes
 
