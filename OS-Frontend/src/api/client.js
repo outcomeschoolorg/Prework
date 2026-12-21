@@ -9,12 +9,22 @@ export const apiClient = axios.create({
 });
 
 export const setAuthToken = (token) => {
-  if (token) {
+  if (typeof token === "string" && token) {
     apiClient.defaults.headers.common.Authorization = `Bearer ${token}`;
+    localStorage.setItem("os_auth_token", token);
   } else {
     delete apiClient.defaults.headers.common.Authorization;
+    localStorage.removeItem("os_auth_token");
   }
 };
+
+apiClient.interceptors.request.use((config) => {
+  const storedToken = localStorage.getItem("os_auth_token");
+  if (storedToken && !config.headers.Authorization) {
+    config.headers.Authorization = `Bearer ${storedToken}`;
+  }
+  return config;
+});
 
 export const api = {
   login: (payload) => apiClient.post("/login", payload),

@@ -2,11 +2,16 @@ import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
 import { api, setAuthToken } from "../../api/client";
 
 const initialState = {
-  token: null,
+  token: localStorage.getItem("os_auth_token") || null,
   user: null,
   loading: false,
   error: null,
 };
+
+const storedToken = initialState.token;
+if (storedToken) {
+  setAuthToken(storedToken);
+}
 
 export const loginUser = createAsyncThunk(
   "auth/login",
@@ -107,9 +112,13 @@ const authSlice = createSlice({
       })
       .addCase(fetchProfile.fulfilled, (state, action) => {
         state.loading = false;
-        state.token = action.payload.token || true;
+        const profileToken =
+          typeof action.payload.token === "string"
+            ? action.payload.token
+            : state.token;
+        state.token = profileToken || true;
         state.user = action.payload.data;
-        setAuthToken(action.payload.token);
+        setAuthToken(profileToken);
       })
       .addCase(fetchProfile.rejected, (state) => {
         state.loading = false;
