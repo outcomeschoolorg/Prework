@@ -18,6 +18,13 @@ export const loginUser = createAsyncThunk(
   async (payload, thunkAPI) => {
     try {
       const { data } = await api.login(payload);
+      if (
+        data.status !== true ||
+        typeof data.token !== "string" ||
+        !data.token
+      ) {
+        return thunkAPI.rejectWithValue(data.message || "Login failed");
+      }
       return data;
     } catch (error) {
       return thunkAPI.rejectWithValue(
@@ -43,7 +50,7 @@ export const registerUser = createAsyncThunk(
 
 export const fetchProfile = createAsyncThunk(
   "auth/profile",
-  async (_, thunkAPI) => {
+  async (_tokenAtRequest, thunkAPI) => {
     try {
       const { data } = await api.profile();
       return data;
@@ -111,6 +118,7 @@ const authSlice = createSlice({
         state.loading = true;
       })
       .addCase(fetchProfile.fulfilled, (state, action) => {
+        if (action.meta.arg !== state.token) return;
         state.loading = false;
         const profileToken =
           typeof action.payload.token === "string"
@@ -120,7 +128,8 @@ const authSlice = createSlice({
         state.user = action.payload.data;
         setAuthToken(profileToken);
       })
-      .addCase(fetchProfile.rejected, (state) => {
+      .addCase(fetchProfile.rejected, (state, action) => {
+        if (action.meta.arg !== state.token) return;
         state.loading = false;
         state.token = false;
         state.user = null;

@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import { fetchProfile, logout, logoutUser } from '../features/auth/authSlice';
@@ -17,10 +17,12 @@ export default function AppShell({ children }) {
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const { token, user } = useSelector((state) => state.auth);
+  const profileCheckStarted = useRef(false);
 
   useEffect(() => {
-    if (token === null) {
-      dispatch(fetchProfile());
+    if (!profileCheckStarted.current) {
+      profileCheckStarted.current = true;
+      dispatch(fetchProfile(token));
     }
   }, [dispatch, token]);
 
